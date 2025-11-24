@@ -1,0 +1,52 @@
+/* General settings */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f8f9fa;
+}
+
+.max-width-lg {
+    max-width: 1200px;
+}
+
+.section-padding {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+
+/* Profile Section Background */
+.profile-section {
+    background-color: #e9ecef; /* Light grey background */
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+    border-radius: 0.5rem;
+}
+
+/* THE IMAGE BORDER SETTINGS */
+.cv-photo img{
+    width: 180px;        /* make it a square */
+    height: 180px;
+    border-radius: 50%;  /* makes it round */
+    overflow: hidden;    /* hides the edges of the image */
+    margin: 0 auto 20px; /* center it */
+}
+.profile-photo {
+    width: 180px;          /* size of the photo */
+    height: 180px;
+    border-radius: 50%;    /* makes it perfectly round */
+    object-fit: cover;     /* ensures the image fills the circle */
+    border: 4px solid #ffffff; /* optional white border */
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.1); /* optional subtle shadow */
+    display: block;
+    margin: 0 auto;  
+}
+
+/* Card Hover Effects */
+.card {
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
